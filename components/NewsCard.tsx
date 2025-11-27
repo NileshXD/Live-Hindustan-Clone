@@ -7,7 +7,6 @@ interface NewsCardProps {
 }
 
 export default function NewsCard({ article }: NewsCardProps) {
-    // Fallback image if none provided
     const imageUrl = article.imageUrl || "https://placehold.co/600x400/png?text=No+Image";
 
     return (

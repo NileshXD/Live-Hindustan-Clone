@@ -6,7 +6,7 @@ interface HeroProps {
     article: Article;
 }
 
-export default function Hero({ article }: HeroProps) {
+export default function Hero({ article }: HeroProps) { 
     const imageUrl = article.imageUrl || "https://placehold.co/1200x600/png?text=No+Image";
 
     return (
@@ -21,7 +21,6 @@ export default function Hero({ article }: HeroProps) {
                         className="object-cover group-hover:scale-105 transition-transform duration-500"
                         sizes="100vw"
                     />
-                    {/* Gradient Overlay */}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
                 </div>
 

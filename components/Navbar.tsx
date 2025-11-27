@@ -19,12 +19,10 @@ export default function Navbar() {
         <nav className="bg-red-700 text-white shadow-md sticky top-0 z-50">
             <div className="container mx-auto px-4">
                 <div className="flex justify-between items-center h-16">
-                    {/* Logo */}
                     <Link href="/" className="text-2xl font-bold tracking-tight">
                         Live Hindustan Clone AST
                     </Link>
 
-                    {/* Desktop Menu */}
                     <div className="hidden md:flex space-x-6">
                         {navLinks.map((link) => (
                             <Link
@@ -37,7 +35,6 @@ export default function Navbar() {
                         ))}
                     </div>
 
-                    {/* Mobile Menu Button */}
                     <div className="md:hidden">
                         <button
                             onClick={() => setIsOpen(!isOpen)}
@@ -72,7 +69,6 @@ export default function Navbar() {
                 </div>
             </div>
 
-            {/* Mobile Menu Dropdown */}
             {isOpen && (
                 <div className="md:hidden bg-red-800">
                     <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
